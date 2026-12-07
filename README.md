@@ -1,6 +1,6 @@
 <p align="center"><img src="./.assets/banner.png" alt="aimms how-to: Play a Sound from aimms" width="100%"></p>
 
-# aimms How-to: Play a Sound from aimms
+# aimms How-to: Play a Sound from aimms 
 
 ![aimms version](https://img.shields.io/badge/aimms-26.9-BCEC48?style=for-the-badge&labelColor=0B0B0C&color=BCEC48)
 ![WebUI version](https://img.shields.io/badge/WebUI-26.13.2.24-BCEC48?style=for-the-badge&labelColor=0B0B0C&color=BCEC48)
