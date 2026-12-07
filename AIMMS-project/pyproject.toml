@@ -1,0 +1,10 @@
+[project]
+name = "playing-a-sound"
+version = "0.1.0"
+description = "Play a WAV file from AIMMS with the Python-Bridge and winsound"
+requires-python = "==3.14.*"
+dependencies = [
+    "aimmspy>=26.1.8.3"
+]
+[tool.uv]
+python-preference = "only-managed"

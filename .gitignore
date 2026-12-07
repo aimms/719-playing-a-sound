@@ -1,0 +1,19 @@
+# AIMMS: backups, logs, temporary PRO files and packaged apps
+Backup/
+backup/
+log/
+logs/
+*.log
+PROTemp/
+*.aimmslockfile
+.edited
+*.aimmspack
+*.zip
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+uv.lock
+model_stub.py
+model_stub.pyi
